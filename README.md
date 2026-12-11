@@ -38,7 +38,7 @@ MultiHUD is a **visual dashboard and race-overlay mod** for CarX Drift Racing On
 - Need to see **the circuit map and your direction on it**? Use the **Minimap**.
 - They are independent and can both be enabled. Changing one does not change the settings of the other.
 
-The radar detection range is adjustable from **5–25 m**. Its optional **Show Only When Close** setting hides the radar when no car is within the chosen near distance. The minimap has its own **0–5 zoom control**: `0` is the farthest view (`0.25×` map scale), `1` is `1×`, and `2–5` correspond to `2×–5×`. With **Follow Car**, the map rotates to keep your heading pointing up; **North Up** keeps the map fixed.
+The radar detection range is adjustable from **5–25 m**. Its optional **Show Only When Close** setting hides the radar when no car is within the chosen near distance. The minimap has its own **0–10 zoom control**: `0` is the farthest view (`0.25×` map scale), `1` is `1×`, and `2–10` correspond to `2×–10×`. With **Follow Car**, the map rotates to keep your heading pointing up; **North Up** keeps the map fixed.
 
 > **Race visibility:** DovaRadar, the minimap, and the Players List are race overlays. The minimap stays hidden in menus and while the game is loading, even if it is enabled in settings. It can be shown in the layout editor preview.
 
