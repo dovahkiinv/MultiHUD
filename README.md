@@ -90,64 +90,45 @@ The separate **NFS Gauges** page contains one default set and **10 custom gauge 
 
 ## HUD previews
 
-A few examples from the built-in theme gallery:
+All **21 main HUD themes** from the built-in theme gallery:
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="README_assets/hud-nfsu2.png" alt="NFS Underground 2 HUD preview" width="420"><br><sub><strong>NFS Underground 2</strong></sub></td>
-    <td align="center" width="50%"><img src="README_assets/hud-fh4.png" alt="Forza Horizon 4 HUD preview" width="420"><br><sub><strong>Forza Horizon 4</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/ECUMasterADU.png" alt="ECUMaster ADU5" width="200"><br><sub><strong>ECUMaster ADU5</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/HaltechIC7.png" alt="Haltech iC-7" width="200"><br><sub><strong>Haltech iC-7</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/DiRT3.png" alt="DiRT 3" width="200"><br><sub><strong>DiRT 3</strong></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="README_assets/hud-gt7.png" alt="Gran Turismo 7 HUD preview" width="420"><br><sub><strong>Gran Turismo 7</strong></sub></td>
-    <td align="center"><img src="README_assets/hud-ecumaster-adu.png" alt="ECUMaster ADU HUD preview" width="420"><br><sub><strong>ECUMaster ADU5</strong></sub></td>
+    <td align="center"><img src="README_assets/hud-nfs-pro-street.png" alt="NFS Pro Street" width="200"><br><sub><strong>NFS Pro Street</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/Two_Faded.png" alt="2Faded" width="200"><br><sub><strong>2Faded</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/AssettoCorsa.png" alt="Assetto Corsa" width="200"><br><sub><strong>Assetto Corsa</strong></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="README_assets/hud-haltech-ic7.png" alt="Haltech iC-7 HUD preview" width="420"><br><sub><strong>Haltech iC-7</strong></sub></td>
-    <td align="center"><img src="README_assets/hud-initial-d.png" alt="Initial D HUD preview" width="420"><br><sub><strong>Initial D</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/CMRT_TeamVegas.png" alt="CMRT Team Vegas" width="200"><br><sub><strong>CMRT Team Vegas</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/Driveclub.png" alt="Driveclub" width="200"><br><sub><strong>Driveclub</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/FH4_Digital.png" alt="FH4 Digital" width="200"><br><sub><strong>FH4 Digital</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Resources/MenuPreviews/GT3.png" alt="GT3" width="200"><br><sub><strong>GT3</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/GT4_Prologue.png" alt="GT4 Prologue" width="200"><br><sub><strong>GT4 Prologue</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/GT7.png" alt="GT7" width="200"><br><sub><strong>GT7</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Resources/MenuPreviews/Minimalista.png" alt="Minimalista" width="200"><br><sub><strong>Minimalista</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/NFSMW05UI.png" alt="NFSMW05UI 2.0" width="200"><br><sub><strong>NFSMW05UI 2.0</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/OMNI.png" alt="OMNI" width="200"><br><sub><strong>OMNI</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Resources/MenuPreviews/cmrt.png" alt="CMRT" width="200"><br><sub><strong>CMRT</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/FH4.png" alt="FH4" width="200"><br><sub><strong>FH4</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/granturismo.png" alt="GranTurismo, KM/H only" width="200"><br><sub><strong>GranTurismo · KM/H only</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Resources/MenuPreviews/InitialD.png" alt="Initial D" width="200"><br><sub><strong>Initial D</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/NFS2015.png" alt="NFS2015" width="200"><br><sub><strong>NFS2015</strong></sub></td>
+    <td align="center"><img src="Resources/MenuPreviews/WM3.png" alt="Wangan Midnight 3" width="200"><br><sub><strong>WM3 · Wangan Midnight 3</strong></sub></td>
   </tr>
 </table>
-
-<details>
-  <summary><strong>Show previews of all 21 main HUD themes</strong></summary>
-  <br>
-  <table>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/ECUMasterADU.png" alt="ECUMaster ADU5" width="160"><br><sub><strong>ECUMaster ADU5</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/HaltechIC7.png" alt="Haltech iC-7" width="160"><br><sub><strong>Haltech iC-7</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/DiRT3.png" alt="DiRT 3" width="160"><br><sub><strong>DiRT 3</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="README_assets/hud-nfs-pro-street.png" alt="NFS Pro Street" width="160"><br><sub><strong>NFS Pro Street</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/Two_Faded.png" alt="2Faded" width="160"><br><sub><strong>2Faded</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/AssettoCorsa.png" alt="Assetto Corsa" width="160"><br><sub><strong>Assetto Corsa</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/CMRT_TeamVegas.png" alt="CMRT Team Vegas" width="160"><br><sub><strong>CMRT Team Vegas</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/Driveclub.png" alt="Driveclub" width="160"><br><sub><strong>Driveclub</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/FH4_Digital.png" alt="FH4 Digital" width="160"><br><sub><strong>FH4 Digital</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/GT3.png" alt="GT3" width="160"><br><sub><strong>GT3</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/GT4_Prologue.png" alt="GT4 Prologue" width="160"><br><sub><strong>GT4 Prologue</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/GT7.png" alt="GT7" width="160"><br><sub><strong>GT7</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/Minimalista.png" alt="Minimalista" width="160"><br><sub><strong>Minimalista</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/NFSMW05UI.png" alt="NFSMW05UI 2.0" width="160"><br><sub><strong>NFSMW05UI 2.0</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/OMNI.png" alt="OMNI" width="160"><br><sub><strong>OMNI</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/cmrt.png" alt="CMRT" width="160"><br><sub><strong>CMRT</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/FH4.png" alt="FH4" width="160"><br><sub><strong>FH4</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/granturismo.png" alt="GranTurismo, KM/H only" width="160"><br><sub><strong>GranTurismo · KM/H only</strong></sub></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="Resources/MenuPreviews/InitialD.png" alt="Initial D" width="160"><br><sub><strong>Initial D</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/NFS2015.png" alt="NFS2015" width="160"><br><sub><strong>NFS2015</strong></sub></td>
-      <td align="center"><img src="Resources/MenuPreviews/WM3.png" alt="Wangan Midnight 3" width="160"><br><sub><strong>WM3 · Wangan Midnight 3</strong></sub></td>
-    </tr>
-  </table>
-</details>
 
 <details>
   <summary><strong>Show previews of the NFS U2 gauge designs</strong></summary>
